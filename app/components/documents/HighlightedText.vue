@@ -3,7 +3,7 @@
 </template>
 
 <script setup lang="ts">
-import { templateRef } from '@vueuse/core'
+import { useTemplateRef } from 'vue'
 import { parseHighlightMarkers, useHighlightTags, useTextHighlight } from '~/composables'
 
 type Props = {
@@ -21,7 +21,7 @@ const highlighted = computed(() =>
     : { text: props.value, matches: [] },
 )
 const self = reactive({
-  textElement: templateRef<HTMLElement>('textElement'),
+  textElement: useTemplateRef<HTMLElement>('textElement'),
   text: computed(() => highlighted.value.text),
 })
 

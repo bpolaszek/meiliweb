@@ -16,7 +16,7 @@
 </template>
 
 <script setup lang="ts">
-import { templateRef } from '@vueuse/core'
+import { useTemplateRef } from 'vue'
 import type { ComponentPublicInstance } from 'vue'
 import HighlightedText from './HighlightedText.vue'
 
@@ -28,7 +28,7 @@ defineProps<Props>()
 
 const self = reactive({
   truncated: true,
-  textElement: templateRef<ComponentPublicInstance>('textElement'),
+  textElement: useTemplateRef<ComponentPublicInstance>('textElement'),
   showExpandButton: false,
 })
 
