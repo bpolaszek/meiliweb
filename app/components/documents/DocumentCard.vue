@@ -69,7 +69,7 @@ const props = defineProps<Props>()
 const { illustrationAttribute } = useIndexLocalSettings(props.indexUid)
 const picture = computed(() =>
   illustrationAttribute.value
-    ? props.document[illustrationAttribute.value] ?? null
+    ? (props.document[illustrationAttribute.value] ?? null)
     : (Object.values(props.document).find(looksLikeAPictureUrl) as string | null),
 )
 

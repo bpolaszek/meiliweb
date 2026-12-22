@@ -1,0 +1,531 @@
+{
+  "app/app.vue": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 1
+    },
+    "@typescript-eslint/no-unused-vars": {
+      "count": 1
+    }
+  },
+  "app/components/chat/ChatSources.vue": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 1
+    },
+    "@typescript-eslint/no-unused-vars": {
+      "count": 1
+    }
+  },
+  "app/components/documents/ArrayValueRenderer.vue": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 2
+    },
+    "vue/require-v-for-key": {
+      "count": 1
+    },
+    "vue/valid-v-for": {
+      "count": 1
+    }
+  },
+  "app/components/documents/DocumentCard.vue": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 2
+    },
+    "vue/require-v-for-key": {
+      "count": 1
+    }
+  },
+  "app/components/documents/DocumentSlideOver.vue": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 1
+    }
+  },
+  "app/components/documents/DocumentsAsCards.vue": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 1
+    }
+  },
+  "app/components/documents/DocumentsAsMap.vue": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 2
+    },
+    "vue/valid-v-for": {
+      "count": 1
+    }
+  },
+  "app/components/documents/DocumentsAsTable.vue": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 1
+    },
+    "vue/require-v-for-key": {
+      "count": 1
+    }
+  },
+  "app/components/documents/FilterPanel.vue": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 1
+    },
+    "vue/no-unused-vars": {
+      "count": 1
+    },
+    "vue/require-v-for-key": {
+      "count": 2
+    }
+  },
+  "app/components/documents/ObjectValueRenderer.vue": {
+    "@typescript-eslint/no-wrapper-object-types": {
+      "count": 1
+    },
+    "vue/require-v-for-key": {
+      "count": 1
+    }
+  },
+  "app/components/documents/RangeFacet.vue": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 1
+    }
+  },
+  "app/components/documents/StringFacet.vue": {
+    "@typescript-eslint/no-unused-vars": {
+      "count": 2
+    },
+    "vue/require-v-for-key": {
+      "count": 2
+    }
+  },
+  "app/components/documents/ValueRenderer.vue": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 3
+    }
+  },
+  "app/components/layout/Alert.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/components/layout/Badge.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/components/layout/Layout.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/components/layout/PageTabs.vue": {
+    "@typescript-eslint/no-unused-vars": {
+      "count": 1
+    }
+  },
+  "app/components/layout/TopNavigation.vue": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 2
+    },
+    "@typescript-eslint/no-unused-vars": {
+      "count": 1
+    }
+  },
+  "app/components/layout/dialogs/PromisifiedDialogs.vue": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 1
+    }
+  },
+  "app/components/layout/forms/Button.vue": {
+    "@typescript-eslint/no-unused-expressions": {
+      "count": 4
+    },
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/components/layout/forms/Buttons.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/components/layout/forms/Label.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/components/layout/forms/Select.vue": {
+    "@typescript-eslint/no-unused-expressions": {
+      "count": 3
+    },
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/components/layout/forms/SplitLinesTextarea.vue": {
+    "vue/require-valid-default-prop": {
+      "count": 1
+    }
+  },
+  "app/components/layout/forms/Textarea.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/components/layout/tables/Table.vue": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 1
+    },
+    "vue/multi-word-component-names": {
+      "count": 1
+    },
+    "vue/no-dupe-keys": {
+      "count": 1
+    },
+    "vue/require-v-for-key": {
+      "count": 5
+    },
+    "vue/require-valid-default-prop": {
+      "count": 1
+    }
+  },
+  "app/components/settings/AttributesAsBadgesEditor.vue": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 1
+    }
+  },
+  "app/components/settings/AttributesAsDateTimeEditor.vue": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 1
+    }
+  },
+  "app/components/settings/SynonymEntry.vue": {
+    "vue/no-mutating-props": {
+      "count": 2
+    }
+  },
+  "app/components/settings/embedder/RestEmbedderForm.vue": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 1
+    }
+  },
+  "app/composables/useChatCompletion.ts": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 3
+    }
+  },
+  "app/composables/useFields.ts": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 1
+    }
+  },
+  "app/composables/useFormSubmit.ts": {
+    "@typescript-eslint/no-unsafe-function-type": {
+      "count": 1
+    }
+  },
+  "app/composables/useIndexOperations.ts": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 3
+    },
+    "@typescript-eslint/no-unused-vars": {
+      "count": 1
+    },
+    "prefer-const": {
+      "count": 5
+    }
+  },
+  "app/composables/useSimilarDocuments.ts": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 1
+    }
+  },
+  "app/error.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/middleware/credentials-check.global.ts": {
+    "@typescript-eslint/no-unused-vars": {
+      "count": 2
+    }
+  },
+  "app/pages/backup/dumps.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/pages/backup/export.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/pages/backup/index.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/pages/backup/snapshots.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/pages/chat/[workspace]/index.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/pages/chat/[workspace]/settings.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/pages/chat/index.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/pages/index.vue": {
+    "@typescript-eslint/no-unused-vars": {
+      "count": 1
+    },
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/pages/indexes/[indexUid]/documents/index.vue": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 3
+    },
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/pages/indexes/[indexUid]/settings.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    },
+    "vue/require-v-for-key": {
+      "count": 1
+    }
+  },
+  "app/pages/indexes/[indexUid]/settings/chat.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/pages/indexes/[indexUid]/settings/dictionary.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/pages/indexes/[indexUid]/settings/embedders.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/pages/indexes/[indexUid]/settings/export.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/pages/indexes/[indexUid]/settings/fields.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    },
+    "vue/require-v-for-key": {
+      "count": 1
+    }
+  },
+  "app/pages/indexes/[indexUid]/settings/ranking-rules.vue": {
+    "@typescript-eslint/no-unused-vars": {
+      "count": 1
+    }
+  },
+  "app/pages/indexes/[indexUid]/settings/synonyms.vue": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 1
+    },
+    "@typescript-eslint/no-unused-vars": {
+      "count": 1
+    },
+    "vue/multi-word-component-names": {
+      "count": 1
+    },
+    "vue/valid-v-for": {
+      "count": 1
+    }
+  },
+  "app/pages/indexes/create.vue": {
+    "@typescript-eslint/no-unused-vars": {
+      "count": 1
+    },
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/pages/indexes/index.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/pages/keys/index.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    },
+    "vue/require-v-for-key": {
+      "count": 2
+    }
+  },
+  "app/pages/keys/settings.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/pages/keys/settings/create-token.vue": {
+    "@typescript-eslint/no-unused-vars": {
+      "count": 1
+    },
+    "vue/require-v-for-key": {
+      "count": 1
+    }
+  },
+  "app/pages/keys/settings/create.vue": {
+    "@typescript-eslint/no-unused-expressions": {
+      "count": 1
+    },
+    "@typescript-eslint/no-unused-vars": {
+      "count": 1
+    },
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/pages/login.vue": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 1
+    },
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/pages/logout.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/pages/network/index.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/pages/search-rules/index.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/pages/tasks.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/pages/tasks/batches.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    },
+    "vue/require-v-for-key": {
+      "count": 1
+    }
+  },
+  "app/pages/tasks/index.vue": {
+    "vue/multi-word-component-names": {
+      "count": 1
+    },
+    "vue/require-v-for-key": {
+      "count": 1
+    }
+  },
+  "app/pages/webhooks/index.vue": {
+    "@typescript-eslint/no-unused-vars": {
+      "count": 1
+    },
+    "vue/multi-word-component-names": {
+      "count": 1
+    }
+  },
+  "app/plugins/vue3-sortable.ts": {
+    "@typescript-eslint/ban-ts-comment": {
+      "count": 1
+    }
+  },
+  "app/stores/confirmation-dialog.ts": {
+    "@typescript-eslint/no-empty-object-type": {
+      "count": 2
+    }
+  },
+  "app/stores/credentials.ts": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 2
+    }
+  },
+  "app/stores/promisified-dialogs.ts": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 32
+    }
+  },
+  "app/utils/applied-filters.ts": {
+    "@typescript-eslint/no-unused-expressions": {
+      "count": 2
+    }
+  },
+  "app/utils/embedder-presets.ts": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 4
+    }
+  },
+  "app/utils/embedders.ts": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 13
+    }
+  },
+  "app/utils/index.ts": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 1
+    }
+  },
+  "app/utils/looks-like-a-picture-url.ts": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 1
+    }
+  },
+  "app/utils/process-iterator-by-chunks.ts": {
+    "@typescript-eslint/no-unsafe-function-type": {
+      "count": 1
+    }
+  },
+  "app/utils/promisified-file-reader.ts": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 4
+    }
+  },
+  "app/utils/random-int.ts": {
+    "no-useless-assignment": {
+      "count": 1
+    }
+  },
+  "app/utils/resettable-ref.ts": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 3
+    },
+    "@typescript-eslint/no-unsafe-function-type": {
+      "count": 1
+    }
+  },
+  "app/utils/safe-torefs.ts": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 1
+    },
+    "@typescript-eslint/no-unsafe-function-type": {
+      "count": 2
+    }
+  },
+  "index.d.ts": {
+    "@typescript-eslint/no-explicit-any": {
+      "count": 1
+    }
+  }
+}

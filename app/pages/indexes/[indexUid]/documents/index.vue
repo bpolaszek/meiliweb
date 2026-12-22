@@ -352,7 +352,7 @@ const imageSearchEmbedders = embedderNames.filter((name) => hasMediaSearchFragme
 const imageSearchEmbedder = ref<string>(
   imageSearchEmbedders.includes(searchSettings.value.hybridEmbedder as string)
     ? (searchSettings.value.hybridEmbedder as string)
-    : imageSearchEmbedders[0] ?? '',
+    : (imageSearchEmbedders[0] ?? ''),
 )
 type ImageSearch = { fileName: string; image: MediaBinary }
 const imageSearch = ref<ImageSearch | null>(null)
